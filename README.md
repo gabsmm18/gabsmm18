@@ -8,6 +8,7 @@ with a focus on monetary policy, interest rates and FX.
 
 ## Systematic Macro Strategies
 
+- [Fed-ECB-policy-divergence-strategy](https://github.com/gabsmm18/fed-ecb-policy-divergence-strategy): A rates and FX strategy that trades Fed–ECB policy divergence: Taylor-rule gaps, floored at the lower bound,   signal when markets misprice each central bank and drive 2-year duration, US–EUR spread and EUR/USD positions. On euro 2-year bonds it lifts Sharpe from 0.01 to 0.59 (+5.8% in 2022, when buy-and-hold lost 5.8%).
 - [Danish-mbs-rate-neutral-carry](https://github.com/gabsmm18/Danish-mbs-rate-neutral-carry):
   Rate-neutral relative value on Danish mortgage bonds, 1987–2026. Beta-hedging removes the hidden rate exposure of the yield spread (Sharpe 0.34 to 0.86, 1.21 with value timing) and reveals the negative            convexity of callable mortgages.
 - [Predicting the Nationalbank](https://github.com/gabsmm18/Predicting-the-Nationalbank)
