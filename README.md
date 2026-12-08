@@ -5,6 +5,10 @@ MSc Applied Economics and Finance, Copenhagen Business School
 Empirical macroeconomics and systematic macro strategies,
 with a focus on monetary policy, interest rates and FX.
 
+### 📊 [Macro Strategy Monitor](https://gabsmm18.github.io/Macro-Strategy-Monitor/) – live dashboard
+
+A live dashboard that runs all my strategies together and updates itself every week from FRED, the ECB Data Portal and Statistics Denmark. It shows current signals, a central-bank map of Taylor-rule mispricing, performance and risk statistics, an interactive Taylor-rule calculator, upcoming catalysts and a weekly note. Combined in an equal-risk portfolio with ex-ante volatility targeting.
+
 
 ## Systematic Macro Strategies
 
