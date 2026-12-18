@@ -12,6 +12,8 @@ A live dashboard that runs all my strategies together and updates itself every w
 
 ## Systematic Macro Strategies
 
+- [G10 Macro Momentum](https://github.com/gabsmm18/g10-macro-momentum) – Systematic global macro strategy trading G10 bonds, equities and currencies on 12-month trends in growth, inflation, competitiveness,         monetary policy and risk sentiment (Sharpe 0.66, t-stat 3.7, 1990–2026, net of costs).
+  Uncorrelated with equities and FX carry, it gained on average +4.6% per quarter in the 10 worst quarters for US equities; based on Brooks (2017, AQR).
 - [Fed-ECB-policy-divergence-strategy](https://github.com/gabsmm18/fed-ecb-policy-divergence-strategy): A rates and FX strategy that trades Fed–ECB policy divergence: Taylor-rule gaps, floored at the lower bound,   signal when markets misprice each central bank and drive 2-year duration, US–EUR spread and EUR/USD positions. On euro 2-year bonds it lifts Sharpe from 0.01 to 0.59 (+5.8% in 2022, when buy-and-hold lost 5.8%).
 - [Danish-mbs-rate-neutral-carry](https://github.com/gabsmm18/Danish-mbs-rate-neutral-carry):
   Rate-neutral relative value on Danish mortgage bonds, 1987–2026. Beta-hedging removes the hidden rate exposure of the yield spread (Sharpe 0.34 to 0.86, 1.21 with value timing) and reveals the negative            convexity of callable mortgages.
